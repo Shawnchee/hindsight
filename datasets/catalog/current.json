@@ -31,10 +31,15 @@
   "last_refresh": {
     "added": 0,
     "metadata_files_checked": 8,
-    "pending": 25,
+    "pending": 26,
     "source": "DeFiHackLabs"
   },
   "pending": [
+    {
+      "date": "2026-11-27",
+      "name": "SVT",
+      "reason": "chain_missing_or_conflicting"
+    },
     {
       "date": "2026-11-24",
       "name": "BiswapPoolV3",
@@ -53,7 +58,7 @@
     {
       "date": "2026-11-16",
       "name": "MOREDeFi",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-15",
@@ -103,17 +108,17 @@
     {
       "date": "2026-10-24",
       "name": "X100Senate",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-20",
       "name": "SliceFundsModule",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-19",
       "name": "Argent",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-18",
@@ -123,17 +128,17 @@
     {
       "date": "2026-10-17",
       "name": "TIPMine",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-10-09",
       "name": "EtherVista",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-10-09",
       "name": "BitBay",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-10-06",
@@ -162,8 +167,8 @@
     }
   ],
   "related_reports": {},
-  "scan_offset": 13,
+  "scan_offset": 17,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-11-28T08:55:04Z",
-  "upstream_commit": "a2c51fdbcaa7c684f01c13353b61f3501470b363"
+  "updated_at": "2026-11-29T08:46:37Z",
+  "upstream_commit": "3fc50d028dd340f4664348cfb238b59dd97e9217"
 }
