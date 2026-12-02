@@ -58,37 +58,37 @@
     {
       "date": "2026-11-16",
       "name": "MOREDeFi",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-15",
       "name": "ChainGames",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-10",
       "name": "Unifund",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-09",
       "name": "GDC",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-04",
       "name": "TENDRIL",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-01",
       "name": "Premia",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-10-28",
       "name": "ZkLinkNova",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-10-27",
@@ -163,12 +163,12 @@
     {
       "date": "2026-10-02",
       "name": "GoldPesa",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 3,
+  "scan_offset": 7,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-01T17:24:22Z",
+  "updated_at": "2026-12-02T22:43:45Z",
   "upstream_commit": "3fc50d028dd340f4664348cfb238b59dd97e9217"
 }
