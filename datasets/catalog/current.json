@@ -36,6 +36,11 @@
   },
   "pending": [
     {
+      "date": "2026-11-29",
+      "name": "EOS",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
       "date": "2026-11-27",
       "name": "SVT",
       "reason": "chain_missing_or_conflicting"
@@ -53,7 +58,7 @@
     {
       "date": "2026-11-18",
       "name": "sBOLD",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-16",
@@ -73,17 +78,17 @@
     {
       "date": "2026-11-09",
       "name": "GDC",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-04",
       "name": "TENDRIL",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-01",
       "name": "Premia",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-28",
@@ -93,17 +98,17 @@
     {
       "date": "2026-10-27",
       "name": "FenceTranchePool",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-10-26",
       "name": "SafeApprovalSquat",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-10-25",
       "name": "Yapeswap",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-10-24",
@@ -159,16 +164,11 @@
       "date": "2026-10-03",
       "name": "MALT",
       "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-02",
-      "name": "GoldPesa",
-      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 7,
+  "scan_offset": 11,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-02T22:43:45Z",
-  "upstream_commit": "3fc50d028dd340f4664348cfb238b59dd97e9217"
+  "updated_at": "2026-12-04T01:59:33Z",
+  "upstream_commit": "2e8e2b333c9a4b1662a40f76ff3173a7df0aca41"
 }
