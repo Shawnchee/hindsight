@@ -36,6 +36,11 @@
   },
   "pending": [
     {
+      "date": "2026-12-02",
+      "name": "PeakDeFi",
+      "reason": "missing_attack_transaction_or_victim"
+    },
+    {
       "date": "2026-11-29",
       "name": "EOS",
       "reason": "chain_missing_or_conflicting"
@@ -133,42 +138,37 @@
     {
       "date": "2026-10-17",
       "name": "TIPMine",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-09",
       "name": "EtherVista",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-09",
       "name": "BitBay",
-      "reason": "chain_missing_or_conflicting"
-    },
-    {
-      "date": "2026-10-06",
-      "name": "SetProtocol",
-      "reason": "chain_missing_or_conflicting"
-    },
-    {
-      "date": "2026-10-06",
-      "name": "SetProtocol",
       "reason": "daily_fetch_cap"
+    },
+    {
+      "date": "2026-10-06",
+      "name": "SetProtocol",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
+      "date": "2026-10-06",
+      "name": "SetProtocol",
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-10-06",
       "name": "MakerDAOFlipKeeper",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-03",
-      "name": "MALT",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     }
   ],
   "related_reports": {},
-  "scan_offset": 19,
+  "scan_offset": 1,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-06T08:51:56Z",
-  "upstream_commit": "2e8e2b333c9a4b1662a40f76ff3173a7df0aca41"
+  "updated_at": "2026-12-07T09:50:39Z",
+  "upstream_commit": "def3b01fd63d10013dcb24da03d7ed64b19d199a"
 }
