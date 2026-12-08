@@ -58,27 +58,27 @@
     {
       "date": "2026-11-21",
       "name": "Aramid",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-18",
       "name": "sBOLD",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-11-16",
       "name": "MOREDeFi",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-15",
       "name": "ChainGames",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-10",
       "name": "Unifund",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-11-09",
@@ -153,22 +153,22 @@
     {
       "date": "2026-10-06",
       "name": "SetProtocol",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-06",
       "name": "SetProtocol",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-06",
       "name": "MakerDAOFlipKeeper",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 1,
+  "scan_offset": 5,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-07T09:50:39Z",
+  "updated_at": "2026-12-08T11:51:58Z",
   "upstream_commit": "def3b01fd63d10013dcb24da03d7ed64b19d199a"
 }
