@@ -36,6 +36,11 @@
   },
   "pending": [
     {
+      "date": "2026-12-07",
+      "name": "Xave",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
       "date": "2026-12-02",
       "name": "PeakDeFi",
       "reason": "missing_attack_transaction_or_victim"
@@ -53,7 +58,7 @@
     {
       "date": "2026-11-24",
       "name": "BiswapPoolV3",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-21",
@@ -63,17 +68,17 @@
     {
       "date": "2026-11-18",
       "name": "sBOLD",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-16",
       "name": "MOREDeFi",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-15",
       "name": "ChainGames",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-10",
@@ -83,17 +88,17 @@
     {
       "date": "2026-11-09",
       "name": "GDC",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-04",
       "name": "TENDRIL",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-01",
       "name": "Premia",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-10-28",
@@ -159,16 +164,11 @@
       "date": "2026-10-06",
       "name": "SetProtocol",
       "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-06",
-      "name": "MakerDAOFlipKeeper",
-      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 5,
+  "scan_offset": 9,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-08T11:51:58Z",
-  "upstream_commit": "def3b01fd63d10013dcb24da03d7ed64b19d199a"
+  "updated_at": "2026-12-09T12:46:35Z",
+  "upstream_commit": "e5b02c741c30c0cdea450848912b55a8631f3abd"
 }
