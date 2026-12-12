@@ -1,6 +1,6 @@
 {
   "catalog": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "baseline_commit": "23c7bd83ccb4524972a9493617fcc8764ab6269b",
     "entry_count": 358,
     "examples": [
@@ -85,7 +85,7 @@
     ],
     "selection": "Three most recent dated entries for each displayed year; no root-cause labels, PoCs or private source included.",
     "source_csv_sha256": "68f928dc48258302d6cd44a41efd962dddefa6bb1840e1cf3034d268a4b74dd1",
-    "upstream_commit": "e5b02c741c30c0cdea450848912b55a8631f3abd",
+    "upstream_commit": "b1425ac3f288e39240d32ea577fe7bb1e1c48f55",
     "year_counts": {
       "2017": 2,
       "2018": 3,
