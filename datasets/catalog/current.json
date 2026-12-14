@@ -58,37 +58,37 @@
     {
       "date": "2026-11-27",
       "name": "SVT",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-24",
       "name": "BiswapPoolV3",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-21",
       "name": "Aramid",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-18",
       "name": "sBOLD",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-11-16",
       "name": "MOREDeFi",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-15",
       "name": "ChainGames",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-10",
       "name": "Unifund",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-11-09",
@@ -163,12 +163,12 @@
     {
       "date": "2026-10-06",
       "name": "SetProtocol",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 3,
+  "scan_offset": 7,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-13T14:27:01Z",
+  "updated_at": "2026-12-14T15:39:16Z",
   "upstream_commit": "b1425ac3f288e39240d32ea577fe7bb1e1c48f55"
 }
