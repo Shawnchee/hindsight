@@ -144,7 +144,7 @@
   "baseline_as_of": "2026-10-21",
   "entry_count": 358,
   "limitations": "Reported metadata, not verified vulnerabilities. AI summaries are proposals. Possible news matches do not increase counts.",
-  "pending_count": 26,
+  "pending_count": 27,
   "records": [
     {
       "chain_id": 1,
@@ -8725,8 +8725,8 @@
     }
   ],
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-14T15:39:16Z",
-  "upstream_commit": "b1425ac3f288e39240d32ea577fe7bb1e1c48f55",
+  "updated_at": "2026-12-16T12:24:10Z",
+  "upstream_commit": "22bf8dbff09a781c4be2117d46fa73bf55d15c24",
   "year_counts": {
     "2017": 2,
     "2018": 3,

@@ -31,10 +31,20 @@
   "last_refresh": {
     "added": 0,
     "metadata_files_checked": 8,
-    "pending": 26,
+    "pending": 27,
     "source": "DeFiHackLabs"
   },
   "pending": [
+    {
+      "date": "2026-12-15",
+      "name": "YYDS",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "SOLAURUM",
+      "reason": "chain_missing_or_conflicting"
+    },
     {
       "date": "2026-12-10",
       "name": "PREDICT",
@@ -48,12 +58,12 @@
     {
       "date": "2026-12-02",
       "name": "PeakDeFi",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-29",
       "name": "EOS",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-27",
@@ -73,12 +83,12 @@
     {
       "date": "2026-11-18",
       "name": "sBOLD",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-16",
       "name": "MOREDeFi",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-15",
@@ -93,12 +103,12 @@
     {
       "date": "2026-11-09",
       "name": "GDC",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-04",
       "name": "TENDRIL",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-01",
@@ -159,16 +169,11 @@
       "date": "2026-10-09",
       "name": "BitBay",
       "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-06",
-      "name": "SetProtocol",
-      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 7,
+  "scan_offset": 11,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-14T15:39:16Z",
-  "upstream_commit": "b1425ac3f288e39240d32ea577fe7bb1e1c48f55"
+  "updated_at": "2026-12-16T12:24:10Z",
+  "upstream_commit": "22bf8dbff09a781c4be2117d46fa73bf55d15c24"
 }
