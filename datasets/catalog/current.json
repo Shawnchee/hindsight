@@ -36,6 +36,11 @@
   },
   "pending": [
     {
+      "date": "2026-12-16",
+      "name": "FCNY",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
       "date": "2026-12-15",
       "name": "YYDS",
       "reason": "chain_missing_or_conflicting"
@@ -46,14 +51,19 @@
       "reason": "chain_missing_or_conflicting"
     },
     {
+      "date": "2026-12-15",
+      "name": "Lo0p",
+      "reason": "missing_attack_transaction_or_victim"
+    },
+    {
       "date": "2026-12-10",
       "name": "PREDICT",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-07",
       "name": "Xave",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-02",
@@ -93,12 +103,12 @@
     {
       "date": "2026-11-15",
       "name": "ChainGames",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-10",
       "name": "Unifund",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-09",
@@ -113,12 +123,12 @@
     {
       "date": "2026-11-01",
       "name": "Premia",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-10-28",
       "name": "ZkLinkNova",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-10-27",
@@ -159,21 +169,11 @@
       "date": "2026-10-17",
       "name": "TIPMine",
       "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-09",
-      "name": "EtherVista",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-09",
-      "name": "BitBay",
-      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 11,
+  "scan_offset": 15,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-16T12:24:10Z",
-  "upstream_commit": "22bf8dbff09a781c4be2117d46fa73bf55d15c24"
+  "updated_at": "2026-12-17T07:18:29Z",
+  "upstream_commit": "e5bd9c6065cec57abb7b475cdbbe2b76f055e98f"
 }
