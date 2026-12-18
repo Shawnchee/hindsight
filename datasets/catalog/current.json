@@ -31,10 +31,15 @@
   "last_refresh": {
     "added": 0,
     "metadata_files_checked": 8,
-    "pending": 27,
+    "pending": 30,
     "source": "DeFiHackLabs"
   },
   "pending": [
+    {
+      "date": "2026-12-16",
+      "name": "Meshswap",
+      "reason": "chain_missing_or_conflicting"
+    },
     {
       "date": "2026-12-16",
       "name": "FCNY",
@@ -53,7 +58,27 @@
     {
       "date": "2026-12-15",
       "name": "Lo0p",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "RootNFTStaking",
+      "reason": "daily_fetch_cap"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "Jarvis",
+      "reason": "daily_fetch_cap"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "ATR",
+      "reason": "daily_fetch_cap"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "SpaceDog",
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-10",
@@ -63,6 +88,31 @@
     {
       "date": "2026-12-07",
       "name": "Xave",
+      "reason": "daily_fetch_cap"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "BAKStaking",
+      "reason": "daily_fetch_cap"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "MaverickBinPool02",
+      "reason": "daily_fetch_cap"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "MaverickBinPool",
+      "reason": "daily_fetch_cap"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "ORAC",
+      "reason": "daily_fetch_cap"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "BitCat",
       "reason": "daily_fetch_cap"
     },
     {
@@ -83,22 +133,22 @@
     {
       "date": "2026-11-24",
       "name": "BiswapPoolV3",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-21",
       "name": "Aramid",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-18",
       "name": "sBOLD",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-11-16",
       "name": "MOREDeFi",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-15",
@@ -113,67 +163,32 @@
     {
       "date": "2026-11-09",
       "name": "GDC",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-04",
       "name": "TENDRIL",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-01",
       "name": "Premia",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-28",
       "name": "ZkLinkNova",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-27",
       "name": "FenceTranchePool",
       "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-26",
-      "name": "SafeApprovalSquat",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-25",
-      "name": "Yapeswap",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-24",
-      "name": "X100Senate",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-20",
-      "name": "SliceFundsModule",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-19",
-      "name": "Argent",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-18",
-      "name": "AlpsCon",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-17",
-      "name": "TIPMine",
-      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 15,
+  "scan_offset": 19,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-17T07:18:29Z",
-  "upstream_commit": "e5bd9c6065cec57abb7b475cdbbe2b76f055e98f"
+  "updated_at": "2026-12-18T06:35:11Z",
+  "upstream_commit": "f29abfbd14ca5203c9c58a42d3730e3b9673e00d"
 }
