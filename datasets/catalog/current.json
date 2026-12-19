@@ -133,42 +133,42 @@
     {
       "date": "2026-11-24",
       "name": "BiswapPoolV3",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-21",
       "name": "Aramid",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-18",
       "name": "sBOLD",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-16",
       "name": "MOREDeFi",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-11-15",
       "name": "ChainGames",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-10",
       "name": "Unifund",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-11-09",
       "name": "GDC",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-04",
       "name": "TENDRIL",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-01",
@@ -187,8 +187,8 @@
     }
   ],
   "related_reports": {},
-  "scan_offset": 19,
+  "scan_offset": 23,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-18T06:35:11Z",
+  "updated_at": "2026-12-19T06:12:29Z",
   "upstream_commit": "f29abfbd14ca5203c9c58a42d3730e3b9673e00d"
 }
