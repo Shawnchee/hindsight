@@ -58,27 +58,27 @@
     {
       "date": "2026-12-15",
       "name": "Lo0p",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-14",
       "name": "RootNFTStaking",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-14",
       "name": "Jarvis",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-14",
       "name": "ATR",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-10",
       "name": "SpaceDog",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-10",
@@ -173,22 +173,22 @@
     {
       "date": "2026-11-01",
       "name": "Premia",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-28",
       "name": "ZkLinkNova",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-10-27",
       "name": "FenceTranchePool",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 1,
+  "scan_offset": 5,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-20T06:19:10Z",
+  "updated_at": "2026-12-21T07:16:10Z",
   "upstream_commit": "f29abfbd14ca5203c9c58a42d3730e3b9673e00d"
 }
