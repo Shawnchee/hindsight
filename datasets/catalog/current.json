@@ -36,6 +36,21 @@
   },
   "pending": [
     {
+      "date": "2026-12-18",
+      "name": "SKC",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "TheCryptSpace",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "PositionExchange",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
       "date": "2026-12-16",
       "name": "Meshswap",
       "reason": "chain_missing_or_conflicting"
@@ -43,17 +58,17 @@
     {
       "date": "2026-12-16",
       "name": "FCNY",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-15",
       "name": "YYDS",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-15",
       "name": "SOLAURUM",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-15",
@@ -63,7 +78,7 @@
     {
       "date": "2026-12-14",
       "name": "RootNFTStaking",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-14",
@@ -83,7 +98,7 @@
     {
       "date": "2026-12-10",
       "name": "PREDICT",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-07",
@@ -169,26 +184,11 @@
       "date": "2026-11-04",
       "name": "TENDRIL",
       "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-11-01",
-      "name": "Premia",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-28",
-      "name": "ZkLinkNova",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-10-27",
-      "name": "FenceTranchePool",
-      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 5,
+  "scan_offset": 9,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-21T07:16:10Z",
-  "upstream_commit": "f29abfbd14ca5203c9c58a42d3730e3b9673e00d"
+  "updated_at": "2026-12-22T07:33:05Z",
+  "upstream_commit": "e2bcc1b5f04c024059cf2bdf6477fff54bfe5651"
 }
