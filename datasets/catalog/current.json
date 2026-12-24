@@ -36,8 +36,18 @@
   },
   "pending": [
     {
+      "date": "2026-12-21",
+      "name": "SynFutures",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
       "date": "2026-12-18",
       "name": "SKC",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
+      "date": "2026-12-17",
+      "name": "CosmicSignatureGame",
       "reason": "chain_missing_or_conflicting"
     },
     {
@@ -48,12 +58,12 @@
     {
       "date": "2026-12-16",
       "name": "PositionExchange",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-16",
       "name": "Meshswap",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-16",
@@ -103,12 +113,12 @@
     {
       "date": "2026-12-07",
       "name": "Xave",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-07",
       "name": "BAKStaking",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-04",
@@ -123,12 +133,12 @@
     {
       "date": "2026-12-03",
       "name": "ORAC",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-03",
       "name": "BitCat",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-02",
@@ -174,21 +184,11 @@
       "date": "2026-11-10",
       "name": "Unifund",
       "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-11-09",
-      "name": "GDC",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-11-04",
-      "name": "TENDRIL",
-      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 13,
+  "scan_offset": 17,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-23T17:17:09Z",
-  "upstream_commit": "e2bcc1b5f04c024059cf2bdf6477fff54bfe5651"
+  "updated_at": "2026-12-24T07:26:35Z",
+  "upstream_commit": "c87847725c7b2d9704f7de4b973a0f667e8b3f26"
 }
