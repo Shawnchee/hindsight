@@ -1,10 +1,10 @@
 {
   "ai_status": {
-    "input_tokens": 2605,
+    "input_tokens": 311,
     "model": "gemini-3.5-flash-lite",
-    "observed_at": "2026-10-26T14:42:37Z",
-    "output_tokens": 1165,
-    "records": 9,
+    "observed_at": "2026-12-25T07:40:18Z",
+    "output_tokens": 133,
+    "records": 1,
     "requests": 1,
     "status": "ok"
   },
@@ -134,6 +134,20 @@
       "summary": "UNCXSmartTokenVesting pooled token deposits globally and suffered from a double-debit vulnerability on share counts during cancellation, enabling attackers to distort denominators and drain backing funds across multiple tokens.",
       "support_quote": "release() debits that global count but leaves the position's deposited shares in place and cancel() then debits the same shares a second time",
       "training_eligible": false
+    },
+    "dhl_b9ca6c0dac8eb0cc1d43401f": {
+      "evaluation_eligible": false,
+      "generated_at": "2026-12-25T07:40:18Z",
+      "human_verified": false,
+      "id": "dhl_b9ca6c0dac8eb0cc1d43401f",
+      "input_sha256": "70b94b59747ff1ecc9eb0b1cb6b205418179cc8a9ebbe287f23b515a49fda832",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Liquidity withdrawal calculation zeroes the stored reserve against the real balance.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/09aedc50f053f14f969feea37bc67dc3d975219c/README.md",
+      "status": "ai_proposed",
+      "summary": "Security research analysis of the Flashstake incident indicates that liquidity withdrawals paid from the real balance zeroed the stored reserve, allowing stakes to drain the affected pools.",
+      "support_quote": "Liquidity withdrawal paid from the real balance zeroes the stored reserve so any stake drains the pool",
+      "training_eligible": false
     }
   },
   "attribution": {
@@ -142,10 +156,37 @@
     "url": "https://github.com/SunWeb3Sec/DeFiHackLabs"
   },
   "baseline_as_of": "2026-10-21",
-  "entry_count": 358,
+  "entry_count": 359,
   "limitations": "Reported metadata, not verified vulnerabilities. AI summaries are proposals. Possible news matches do not increase counts.",
-  "pending_count": 30,
+  "pending_count": 29,
   "records": [
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xc9fc5a6007c9801ebae1813d4d03208c4e85be44"
+      ],
+      "date": "2026-12-21",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_b9ca6c0dac8eb0cc1d43401f",
+      "loss_reported": "1.362 WETH + 76.46 DAI + 305,331.55 AMP + 47,506.37 XIO (all the paired tokens of four pools) and 171,555.56 FLASH, ~2.35K USD",
+      "name": "Flashstake",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/09aedc50f053f14f969feea37bc67dc3d975219c/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/09aedc50f053f14f969feea37bc67dc3d975219c/src/test/2026-12/Flashstake_exp.sol",
+        "https://etherscan.io/tx/0x6e8d131704b2e173831aa9ced11bd083ec13e030cb7669730b93406f134543fe"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x6e8d131704b2e173831aa9ced11bd083ec13e030cb7669730b93406f134543fe"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/Flashstake_exp.sol"
+      ]
+    },
     {
       "chain_id": 1,
       "contracts": [
@@ -8725,8 +8766,8 @@
     }
   ],
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-24T07:26:35Z",
-  "upstream_commit": "c87847725c7b2d9704f7de4b973a0f667e8b3f26",
+  "updated_at": "2026-12-25T07:40:17Z",
+  "upstream_commit": "09aedc50f053f14f969feea37bc67dc3d975219c",
   "year_counts": {
     "2017": 2,
     "2018": 3,
@@ -8736,6 +8777,6 @@
     "2023": 77,
     "2024": 82,
     "2025": 58,
-    "2026": 60
+    "2026": 61
   }
 }

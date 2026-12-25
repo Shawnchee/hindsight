@@ -1,10 +1,10 @@
 {
   "last_attempt": {
-    "input_tokens": 2605,
+    "input_tokens": 311,
     "model": "gemini-3.5-flash-lite",
-    "observed_at": "2026-10-26T14:42:37Z",
-    "output_tokens": 1165,
-    "records": 9,
+    "observed_at": "2026-12-25T07:40:18Z",
+    "output_tokens": 133,
+    "records": 1,
     "requests": 1,
     "status": "ok"
   },
@@ -133,6 +133,20 @@
       "status": "ai_proposed",
       "summary": "UNCXSmartTokenVesting pooled token deposits globally and suffered from a double-debit vulnerability on share counts during cancellation, enabling attackers to distort denominators and drain backing funds across multiple tokens.",
       "support_quote": "release() debits that global count but leaves the position's deposited shares in place and cancel() then debits the same shares a second time",
+      "training_eligible": false
+    },
+    {
+      "evaluation_eligible": false,
+      "generated_at": "2026-12-25T07:40:18Z",
+      "human_verified": false,
+      "id": "dhl_b9ca6c0dac8eb0cc1d43401f",
+      "input_sha256": "70b94b59747ff1ecc9eb0b1cb6b205418179cc8a9ebbe287f23b515a49fda832",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Liquidity withdrawal calculation zeroes the stored reserve against the real balance.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/09aedc50f053f14f969feea37bc67dc3d975219c/README.md",
+      "status": "ai_proposed",
+      "summary": "Security research analysis of the Flashstake incident indicates that liquidity withdrawals paid from the real balance zeroed the stored reserve, allowing stakes to drain the affected pools.",
+      "support_quote": "Liquidity withdrawal paid from the real balance zeroes the stored reserve so any stake drains the pool",
       "training_eligible": false
     }
   ],

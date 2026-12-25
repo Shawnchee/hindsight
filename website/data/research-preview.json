@@ -1,9 +1,22 @@
 {
   "catalog": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "baseline_commit": "23c7bd83ccb4524972a9493617fcc8764ab6269b",
-    "entry_count": 358,
+    "entry_count": 359,
     "examples": [
+      {
+        "catalog_record_url": "data/catalog.json",
+        "catalog_year": "2026",
+        "chain_classification": "ethereum",
+        "data_stage": "catalog_entry",
+        "enriched_snapshot_member": false,
+        "human_adjudication": "not_established",
+        "incident_id": "dhl_b9ca6c0dac8eb0cc1d43401f",
+        "name": "Flashstake",
+        "reported_date": "2026-12-21",
+        "source_coverage": "not_assessed_by_this_preview",
+        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/09aedc50f053f14f969feea37bc67dc3d975219c/README.md"
+      },
       {
         "catalog_record_url": "https://github.com/Shawnchee/hindsight/blob/main/m0/catalog/ethereum_incidents.csv#L358",
         "catalog_year": "2026",
@@ -29,19 +42,6 @@
         "reported_date": "2026-10-15",
         "source_coverage": "not_assessed_by_this_preview",
         "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/23c7bd83ccb4524972a9493617fcc8764ab6269b/README.md"
-      },
-      {
-        "catalog_record_url": "data/catalog.json",
-        "catalog_year": "2026",
-        "chain_classification": "ethereum",
-        "data_stage": "catalog_entry",
-        "enriched_snapshot_member": false,
-        "human_adjudication": "not_established",
-        "incident_id": "dhl_924f5d54541d03c3e24bf649",
-        "name": "UNCXSmartTokenVesting",
-        "reported_date": "2026-10-14",
-        "source_coverage": "not_assessed_by_this_preview",
-        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/56adc62f45a4774c4d584014b3e5284b0f4d5742/README.md"
       },
       {
         "catalog_record_url": "https://github.com/Shawnchee/hindsight/blob/main/m0/catalog/ethereum_incidents.csv#L299",
@@ -85,7 +85,7 @@
     ],
     "selection": "Three most recent dated entries for each displayed year; no root-cause labels, PoCs or private source included.",
     "source_csv_sha256": "68f928dc48258302d6cd44a41efd962dddefa6bb1840e1cf3034d268a4b74dd1",
-    "upstream_commit": "c87847725c7b2d9704f7de4b973a0f667e8b3f26",
+    "upstream_commit": "09aedc50f053f14f969feea37bc67dc3d975219c",
     "year_counts": {
       "2017": 2,
       "2018": 3,
@@ -95,7 +95,7 @@
       "2023": 77,
       "2024": 82,
       "2025": 58,
-      "2026": 60
+      "2026": 61
     }
   },
   "charts": {
@@ -137,7 +137,7 @@
         "year": "2025"
       },
       {
-        "entries": 60,
+        "entries": 61,
         "year": "2026"
       }
     ],

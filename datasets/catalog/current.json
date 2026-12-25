@@ -26,34 +26,81 @@
       "upstream_paths": [
         "src/test/2026-10/UNCXSmartTokenVesting_exp.sol"
       ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xc9fc5a6007c9801ebae1813d4d03208c4e85be44"
+      ],
+      "date": "2026-12-21",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_b9ca6c0dac8eb0cc1d43401f",
+      "loss_reported": "1.362 WETH + 76.46 DAI + 305,331.55 AMP + 47,506.37 XIO (all the paired tokens of four pools) and 171,555.56 FLASH, ~2.35K USD",
+      "name": "Flashstake",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/09aedc50f053f14f969feea37bc67dc3d975219c/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/09aedc50f053f14f969feea37bc67dc3d975219c/src/test/2026-12/Flashstake_exp.sol",
+        "https://etherscan.io/tx/0x6e8d131704b2e173831aa9ced11bd083ec13e030cb7669730b93406f134543fe"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x6e8d131704b2e173831aa9ced11bd083ec13e030cb7669730b93406f134543fe"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/Flashstake_exp.sol"
+      ]
     }
   ],
   "last_refresh": {
-    "added": 0,
+    "added": 1,
     "metadata_files_checked": 8,
-    "pending": 30,
+    "pending": 29,
     "source": "DeFiHackLabs"
   },
   "pending": [
+    {
+      "date": "2026-12-23",
+      "name": "CHANGE",
+      "reason": "chain_missing_or_conflicting"
+    },
     {
       "date": "2026-12-21",
       "name": "SynFutures",
       "reason": "chain_missing_or_conflicting"
     },
     {
+      "date": "2026-12-21",
+      "name": "LIBERO",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
+      "date": "2026-12-19",
+      "name": "NestedFinance",
+      "reason": "daily_fetch_cap"
+    },
+    {
       "date": "2026-12-18",
       "name": "SKC",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
+    },
+    {
+      "date": "2026-12-17",
+      "name": "MemeNation",
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-17",
       "name": "CosmicSignatureGame",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-16",
       "name": "TheCryptSpace",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-16",
@@ -118,7 +165,7 @@
     {
       "date": "2026-12-07",
       "name": "BAKStaking",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-04",
@@ -138,7 +185,7 @@
     {
       "date": "2026-12-03",
       "name": "BitCat",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-02",
@@ -159,36 +206,11 @@
       "date": "2026-11-24",
       "name": "BiswapPoolV3",
       "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-11-21",
-      "name": "Aramid",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-11-18",
-      "name": "sBOLD",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-11-16",
-      "name": "MOREDeFi",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-11-15",
-      "name": "ChainGames",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-11-10",
-      "name": "Unifund",
-      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 17,
+  "scan_offset": 21,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-24T07:26:35Z",
-  "upstream_commit": "c87847725c7b2d9704f7de4b973a0f667e8b3f26"
+  "updated_at": "2026-12-25T07:40:17Z",
+  "upstream_commit": "09aedc50f053f14f969feea37bc67dc3d975219c"
 }
