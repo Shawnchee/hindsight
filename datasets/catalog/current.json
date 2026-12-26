@@ -53,12 +53,39 @@
       "upstream_paths": [
         "src/test/2026-12/Flashstake_exp.sol"
       ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xdf8b5a14e222ce0e3b8b83c4fea40fecd1f8ae2b"
+      ],
+      "date": "2026-12-24",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_4713bdc820045332bcacf532",
+      "loss_reported": "0.5309 ETH + 550.04 USDT + 0.1844 UNI",
+      "name": "LYNFI",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/0a90ecf82c2312d03ef85e0f26b74ddca21a8372/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/0a90ecf82c2312d03ef85e0f26b74ddca21a8372/src/test/2026-12/LYNFI_exp.sol",
+        "https://etherscan.io/tx/0xa767b7e1f4be1afef9237d2bd44d0be3b22fdf5d45e99451e558f6b4ba589a53"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0xa767b7e1f4be1afef9237d2bd44d0be3b22fdf5d45e99451e558f6b4ba589a53"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/LYNFI_exp.sol"
+      ]
     }
   ],
   "last_refresh": {
     "added": 1,
     "metadata_files_checked": 8,
-    "pending": 29,
+    "pending": 28,
     "source": "DeFiHackLabs"
   },
   "pending": [
@@ -165,52 +192,47 @@
     {
       "date": "2026-12-07",
       "name": "BAKStaking",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-04",
       "name": "MaverickBinPool02",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-04",
       "name": "MaverickBinPool",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-03",
       "name": "ORAC",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-03",
       "name": "BitCat",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-02",
       "name": "PeakDeFi",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-11-29",
       "name": "EOS",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-11-27",
       "name": "SVT",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-11-24",
-      "name": "BiswapPoolV3",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     }
   ],
   "related_reports": {},
-  "scan_offset": 21,
+  "scan_offset": 0,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-25T07:40:17Z",
-  "upstream_commit": "09aedc50f053f14f969feea37bc67dc3d975219c"
+  "updated_at": "2026-12-26T07:17:03Z",
+  "upstream_commit": "0a90ecf82c2312d03ef85e0f26b74ddca21a8372"
 }

@@ -1,9 +1,9 @@
 {
   "last_attempt": {
-    "input_tokens": 311,
+    "input_tokens": 259,
     "model": "gemini-3.5-flash-lite",
-    "observed_at": "2026-12-25T07:40:18Z",
-    "output_tokens": 133,
+    "observed_at": "2026-12-26T07:17:04Z",
+    "output_tokens": 125,
     "records": 1,
     "requests": 1,
     "status": "ok"
@@ -119,6 +119,20 @@
       "status": "ai_proposed",
       "summary": "The BiFi USDT market froze its exchange rate and accumulated a large inactive gap, allowing an attacker to manipulate utilization and extract inflated deposit interest through flash borrowing and repeated repay-and-withdraw cycles.",
       "support_quote": "the idle BiFi USDT market freezes its per-block exchange rate and stores the entire 264,059-block inactive gap on the first action",
+      "training_eligible": false
+    },
+    {
+      "evaluation_eligible": false,
+      "generated_at": "2026-12-26T07:17:04Z",
+      "human_verified": false,
+      "id": "dhl_4713bdc820045332bcacf532",
+      "input_sha256": "9be4d4531ec5ad1757742caf4a788dda587b72bc79286cf11c7d270a99ac172a",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Unrestricted public MasterChef migration mechanism allowing interaction with attacker-seeded pairs",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/0a90ecf82c2312d03ef85e0f26b74ddca21a8372/README.md",
+      "status": "ai_proposed",
+      "summary": "Security research metadata concerning an incident involving LYNFI where a public MasterChef migration function interacted with attacker-seeded pairs, resulting in reported losses.",
+      "support_quote": "Public MasterChef migrate into attacker-seeded pairs",
       "training_eligible": false
     },
     {

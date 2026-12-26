@@ -1,9 +1,22 @@
 {
   "catalog": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "baseline_commit": "23c7bd83ccb4524972a9493617fcc8764ab6269b",
-    "entry_count": 359,
+    "entry_count": 360,
     "examples": [
+      {
+        "catalog_record_url": "data/catalog.json",
+        "catalog_year": "2026",
+        "chain_classification": "ethereum",
+        "data_stage": "catalog_entry",
+        "enriched_snapshot_member": false,
+        "human_adjudication": "not_established",
+        "incident_id": "dhl_4713bdc820045332bcacf532",
+        "name": "LYNFI",
+        "reported_date": "2026-12-24",
+        "source_coverage": "not_assessed_by_this_preview",
+        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/0a90ecf82c2312d03ef85e0f26b74ddca21a8372/README.md"
+      },
       {
         "catalog_record_url": "data/catalog.json",
         "catalog_year": "2026",
@@ -27,19 +40,6 @@
         "incident_id": "20261017_BiFi",
         "name": "BiFi",
         "reported_date": "2026-10-17",
-        "source_coverage": "not_assessed_by_this_preview",
-        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/23c7bd83ccb4524972a9493617fcc8764ab6269b/README.md"
-      },
-      {
-        "catalog_record_url": "https://github.com/Shawnchee/hindsight/blob/main/m0/catalog/ethereum_incidents.csv#L357",
-        "catalog_year": "2026",
-        "chain_classification": "ethereum",
-        "data_stage": "catalog_entry",
-        "enriched_snapshot_member": false,
-        "human_adjudication": "not_established",
-        "incident_id": "20261015_KolanHook",
-        "name": "KolanHook",
-        "reported_date": "2026-10-15",
         "source_coverage": "not_assessed_by_this_preview",
         "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/23c7bd83ccb4524972a9493617fcc8764ab6269b/README.md"
       },
@@ -85,7 +85,7 @@
     ],
     "selection": "Three most recent dated entries for each displayed year; no root-cause labels, PoCs or private source included.",
     "source_csv_sha256": "68f928dc48258302d6cd44a41efd962dddefa6bb1840e1cf3034d268a4b74dd1",
-    "upstream_commit": "09aedc50f053f14f969feea37bc67dc3d975219c",
+    "upstream_commit": "0a90ecf82c2312d03ef85e0f26b74ddca21a8372",
     "year_counts": {
       "2017": 2,
       "2018": 3,
@@ -95,7 +95,7 @@
       "2023": 77,
       "2024": 82,
       "2025": 58,
-      "2026": 61
+      "2026": 62
     }
   },
   "charts": {
@@ -137,7 +137,7 @@
         "year": "2025"
       },
       {
-        "entries": 61,
+        "entries": 62,
         "year": "2026"
       }
     ],
