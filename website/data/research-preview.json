@@ -1,9 +1,35 @@
 {
   "catalog": {
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-27",
     "baseline_commit": "23c7bd83ccb4524972a9493617fcc8764ab6269b",
-    "entry_count": 360,
+    "entry_count": 362,
     "examples": [
+      {
+        "catalog_record_url": "data/catalog.json",
+        "catalog_year": "2026",
+        "chain_classification": "ethereum",
+        "data_stage": "catalog_entry",
+        "enriched_snapshot_member": false,
+        "human_adjudication": "not_established",
+        "incident_id": "dhl_ba916ecf9eeed746c50aafce",
+        "name": "DadUSDC",
+        "reported_date": "2026-12-25",
+        "source_coverage": "not_assessed_by_this_preview",
+        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/README.md"
+      },
+      {
+        "catalog_record_url": "data/catalog.json",
+        "catalog_year": "2026",
+        "chain_classification": "ethereum",
+        "data_stage": "catalog_entry",
+        "enriched_snapshot_member": false,
+        "human_adjudication": "not_established",
+        "incident_id": "dhl_44dac20be2b1d99c1f6df914",
+        "name": "DAGrow",
+        "reported_date": "2026-12-25",
+        "source_coverage": "not_assessed_by_this_preview",
+        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/README.md"
+      },
       {
         "catalog_record_url": "data/catalog.json",
         "catalog_year": "2026",
@@ -16,32 +42,6 @@
         "reported_date": "2026-12-24",
         "source_coverage": "not_assessed_by_this_preview",
         "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/0a90ecf82c2312d03ef85e0f26b74ddca21a8372/README.md"
-      },
-      {
-        "catalog_record_url": "data/catalog.json",
-        "catalog_year": "2026",
-        "chain_classification": "ethereum",
-        "data_stage": "catalog_entry",
-        "enriched_snapshot_member": false,
-        "human_adjudication": "not_established",
-        "incident_id": "dhl_b9ca6c0dac8eb0cc1d43401f",
-        "name": "Flashstake",
-        "reported_date": "2026-12-21",
-        "source_coverage": "not_assessed_by_this_preview",
-        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/09aedc50f053f14f969feea37bc67dc3d975219c/README.md"
-      },
-      {
-        "catalog_record_url": "https://github.com/Shawnchee/hindsight/blob/main/m0/catalog/ethereum_incidents.csv#L358",
-        "catalog_year": "2026",
-        "chain_classification": "ethereum",
-        "data_stage": "catalog_entry",
-        "enriched_snapshot_member": false,
-        "human_adjudication": "not_established",
-        "incident_id": "20261017_BiFi",
-        "name": "BiFi",
-        "reported_date": "2026-10-17",
-        "source_coverage": "not_assessed_by_this_preview",
-        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/23c7bd83ccb4524972a9493617fcc8764ab6269b/README.md"
       },
       {
         "catalog_record_url": "https://github.com/Shawnchee/hindsight/blob/main/m0/catalog/ethereum_incidents.csv#L299",
@@ -85,7 +85,7 @@
     ],
     "selection": "Three most recent dated entries for each displayed year; no root-cause labels, PoCs or private source included.",
     "source_csv_sha256": "68f928dc48258302d6cd44a41efd962dddefa6bb1840e1cf3034d268a4b74dd1",
-    "upstream_commit": "0a90ecf82c2312d03ef85e0f26b74ddca21a8372",
+    "upstream_commit": "a953999c0ed834b4acaea9a938e83c99de830a2c",
     "year_counts": {
       "2017": 2,
       "2018": 3,
@@ -95,7 +95,7 @@
       "2023": 77,
       "2024": 82,
       "2025": 58,
-      "2026": 62
+      "2026": 64
     }
   },
   "charts": {
@@ -137,7 +137,7 @@
         "year": "2025"
       },
       {
-        "entries": 62,
+        "entries": 64,
         "year": "2026"
       }
     ],

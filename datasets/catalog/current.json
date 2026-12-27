@@ -80,12 +80,66 @@
       "upstream_paths": [
         "src/test/2026-12/LYNFI_exp.sol"
       ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xe3a6c116bee3aa23431dbe35d9182338ca4e6bfc"
+      ],
+      "date": "2026-12-25",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_ba916ecf9eeed746c50aafce",
+      "loss_reported": "4,393.20 USDC",
+      "name": "DadUSDC",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/src/test/2026-12/DadUSDC_exp.sol",
+        "https://etherscan.io/tx/0x0f76f21292a8ca35348898cfb52b2385993de30d5884d9534e82e2f8d77f4ce5"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x0f76f21292a8ca35348898cfb52b2385993de30d5884d9534e82e2f8d77f4ce5"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/DadUSDC_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xa50c34ed2c7d373f5f0b55ab0e3ec1d244aa96eb"
+      ],
+      "date": "2026-12-25",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_44dac20be2b1d99c1f6df914",
+      "loss_reported": "101,260.79 DAGR of 76 users' rewards over 48 transactions, of which 5,434.99 USDT was cashed out (this transaction: 1,454.11 USDT)",
+      "name": "DAGrow",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/src/test/2026-12/DAGrow_exp.sol",
+        "https://etherscan.io/tx/0x1118e797bad9bc051d4c461e1f7a6a35910f285c34d53fdcc2a29b6492fc31af"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x1118e797bad9bc051d4c461e1f7a6a35910f285c34d53fdcc2a29b6492fc31af"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/DAGrow_exp.sol"
+      ]
     }
   ],
   "last_refresh": {
-    "added": 1,
+    "added": 2,
     "metadata_files_checked": 8,
-    "pending": 28,
+    "pending": 26,
     "source": "DeFiHackLabs"
   },
   "pending": [
@@ -107,17 +161,17 @@
     {
       "date": "2026-12-19",
       "name": "NestedFinance",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-18",
       "name": "SKC",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-17",
       "name": "MemeNation",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-17",
@@ -212,27 +266,17 @@
     {
       "date": "2026-12-03",
       "name": "BitCat",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-02",
       "name": "PeakDeFi",
-      "reason": "missing_attack_transaction_or_victim"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "EOS",
-      "reason": "chain_missing_or_conflicting"
-    },
-    {
-      "date": "2026-11-27",
-      "name": "SVT",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 0,
+  "scan_offset": 4,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-26T07:17:03Z",
-  "upstream_commit": "0a90ecf82c2312d03ef85e0f26b74ddca21a8372"
+  "updated_at": "2026-12-27T07:14:32Z",
+  "upstream_commit": "a953999c0ed834b4acaea9a938e83c99de830a2c"
 }

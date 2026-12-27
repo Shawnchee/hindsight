@@ -1,10 +1,10 @@
 {
   "ai_status": {
-    "input_tokens": 259,
+    "input_tokens": 428,
     "model": "gemini-3.5-flash-lite",
-    "observed_at": "2026-12-26T07:17:04Z",
-    "output_tokens": 125,
-    "records": 1,
+    "observed_at": "2026-12-27T07:14:33Z",
+    "output_tokens": 231,
+    "records": 2,
     "requests": 1,
     "status": "ok"
   },
@@ -121,6 +121,20 @@
       "support_quote": "the idle BiFi USDT market freezes its per-block exchange rate and stores the entire 264,059-block inactive gap on the first action",
       "training_eligible": false
     },
+    "dhl_44dac20be2b1d99c1f6df914": {
+      "evaluation_eligible": false,
+      "generated_at": "2026-12-27T07:14:33Z",
+      "human_verified": false,
+      "id": "dhl_44dac20be2b1d99c1f6df914",
+      "input_sha256": "e4031e6b88e68bc72940f4fe467c200c9c6232aa3bf351fb8392365054003ab5",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Improper identifier management in the retired user registry.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/README.md",
+      "status": "ai_proposed",
+      "summary": "Security analysis of DAGrow shows that a retired user registry incorrectly assigned identifiers that controlled other users' rewards within the active ledger.",
+      "support_quote": "Retired user registry hands out ids that own other users rewards in the live ledger",
+      "training_eligible": false
+    },
     "dhl_4713bdc820045332bcacf532": {
       "evaluation_eligible": false,
       "generated_at": "2026-12-26T07:17:04Z",
@@ -162,6 +176,20 @@
       "summary": "Security research analysis of the Flashstake incident indicates that liquidity withdrawals paid from the real balance zeroed the stored reserve, allowing stakes to drain the affected pools.",
       "support_quote": "Liquidity withdrawal paid from the real balance zeroes the stored reserve so any stake drains the pool",
       "training_eligible": false
+    },
+    "dhl_ba916ecf9eeed746c50aafce": {
+      "evaluation_eligible": false,
+      "generated_at": "2026-12-27T07:14:33Z",
+      "human_verified": false,
+      "id": "dhl_ba916ecf9eeed746c50aafce",
+      "input_sha256": "58d113cf7226c83fa24ef3356e8da2da1009c23edaea41be416974246385a475",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Share price rounding down behavior during burn calculations.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/README.md",
+      "status": "ai_proposed",
+      "summary": "Research analysis of DadUSDC indicates that share price rounding down during burning operations allowed a large stake to redeem more value than initially contributed.",
+      "support_quote": "Six digit share price rounded down when burning lets a huge stake redeem more than it paid",
+      "training_eligible": false
     }
   },
   "attribution": {
@@ -170,10 +198,64 @@
     "url": "https://github.com/SunWeb3Sec/DeFiHackLabs"
   },
   "baseline_as_of": "2026-10-21",
-  "entry_count": 360,
+  "entry_count": 362,
   "limitations": "Reported metadata, not verified vulnerabilities. AI summaries are proposals. Possible news matches do not increase counts.",
-  "pending_count": 28,
+  "pending_count": 26,
   "records": [
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xe3a6c116bee3aa23431dbe35d9182338ca4e6bfc"
+      ],
+      "date": "2026-12-25",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_ba916ecf9eeed746c50aafce",
+      "loss_reported": "4,393.20 USDC",
+      "name": "DadUSDC",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/src/test/2026-12/DadUSDC_exp.sol",
+        "https://etherscan.io/tx/0x0f76f21292a8ca35348898cfb52b2385993de30d5884d9534e82e2f8d77f4ce5"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x0f76f21292a8ca35348898cfb52b2385993de30d5884d9534e82e2f8d77f4ce5"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/DadUSDC_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xa50c34ed2c7d373f5f0b55ab0e3ec1d244aa96eb"
+      ],
+      "date": "2026-12-25",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_44dac20be2b1d99c1f6df914",
+      "loss_reported": "101,260.79 DAGR of 76 users' rewards over 48 transactions, of which 5,434.99 USDT was cashed out (this transaction: 1,454.11 USDT)",
+      "name": "DAGrow",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/src/test/2026-12/DAGrow_exp.sol",
+        "https://etherscan.io/tx/0x1118e797bad9bc051d4c461e1f7a6a35910f285c34d53fdcc2a29b6492fc31af"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x1118e797bad9bc051d4c461e1f7a6a35910f285c34d53fdcc2a29b6492fc31af"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/DAGrow_exp.sol"
+      ]
+    },
     {
       "chain_id": 1,
       "contracts": [
@@ -8807,8 +8889,8 @@
     }
   ],
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-26T07:17:03Z",
-  "upstream_commit": "0a90ecf82c2312d03ef85e0f26b74ddca21a8372",
+  "updated_at": "2026-12-27T07:14:32Z",
+  "upstream_commit": "a953999c0ed834b4acaea9a938e83c99de830a2c",
   "year_counts": {
     "2017": 2,
     "2018": 3,
@@ -8818,6 +8900,6 @@
     "2023": 77,
     "2024": 82,
     "2025": 58,
-    "2026": 62
+    "2026": 64
   }
 }

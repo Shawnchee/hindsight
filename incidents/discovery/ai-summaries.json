@@ -1,10 +1,10 @@
 {
   "last_attempt": {
-    "input_tokens": 259,
+    "input_tokens": 428,
     "model": "gemini-3.5-flash-lite",
-    "observed_at": "2026-12-26T07:17:04Z",
-    "output_tokens": 125,
-    "records": 1,
+    "observed_at": "2026-12-27T07:14:33Z",
+    "output_tokens": 231,
+    "records": 2,
     "requests": 1,
     "status": "ok"
   },
@@ -123,6 +123,20 @@
     },
     {
       "evaluation_eligible": false,
+      "generated_at": "2026-12-27T07:14:33Z",
+      "human_verified": false,
+      "id": "dhl_44dac20be2b1d99c1f6df914",
+      "input_sha256": "e4031e6b88e68bc72940f4fe467c200c9c6232aa3bf351fb8392365054003ab5",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Improper identifier management in the retired user registry.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/README.md",
+      "status": "ai_proposed",
+      "summary": "Security analysis of DAGrow shows that a retired user registry incorrectly assigned identifiers that controlled other users' rewards within the active ledger.",
+      "support_quote": "Retired user registry hands out ids that own other users rewards in the live ledger",
+      "training_eligible": false
+    },
+    {
+      "evaluation_eligible": false,
       "generated_at": "2026-12-26T07:17:04Z",
       "human_verified": false,
       "id": "dhl_4713bdc820045332bcacf532",
@@ -161,6 +175,20 @@
       "status": "ai_proposed",
       "summary": "Security research analysis of the Flashstake incident indicates that liquidity withdrawals paid from the real balance zeroed the stored reserve, allowing stakes to drain the affected pools.",
       "support_quote": "Liquidity withdrawal paid from the real balance zeroes the stored reserve so any stake drains the pool",
+      "training_eligible": false
+    },
+    {
+      "evaluation_eligible": false,
+      "generated_at": "2026-12-27T07:14:33Z",
+      "human_verified": false,
+      "id": "dhl_ba916ecf9eeed746c50aafce",
+      "input_sha256": "58d113cf7226c83fa24ef3356e8da2da1009c23edaea41be416974246385a475",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Share price rounding down behavior during burn calculations.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/a953999c0ed834b4acaea9a938e83c99de830a2c/README.md",
+      "status": "ai_proposed",
+      "summary": "Research analysis of DadUSDC indicates that share price rounding down during burning operations allowed a large stake to redeem more value than initially contributed.",
+      "support_quote": "Six digit share price rounded down when burning lets a huge stake redeem more than it paid",
       "training_eligible": false
     }
   ],
