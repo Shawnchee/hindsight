@@ -1,41 +1,41 @@
 {
   "coverage": "bounded discovery only; no guarantee of complete or current incident coverage",
   "failed_sources": 0,
-  "lead_count": 253,
-  "observed_at": "2026-12-28T08:06:41Z",
+  "lead_count": 254,
+  "observed_at": "2026-12-28T20:49:43Z",
   "sources": [
     {
       "capped": false,
       "date_window_is_search_filter_only": true,
-      "examined": 63,
+      "examined": 64,
       "excluded": 58,
-      "lead_count": 5,
-      "observed_at": "2026-12-28T08:06:41Z",
+      "lead_count": 6,
+      "observed_at": "2026-12-28T20:49:43Z",
       "request": {
         "num": 10,
         "q": "(Ethereum OR Solidity) (hack OR exploit OR drained) after:2026-12-21 before:2026-12-29"
       },
       "request_url": "https://serpapi.com/search.json",
-      "response_sha256": "8e930b520a5c29076e51d4e6f068b6c5c49be82fdcc54e414d5953d1f146d440",
+      "response_sha256": "f988a5020b6c46a1f00ba177378026e589056c243d2fb560de427f039440f54e",
       "scan_capped": false,
       "single_page": true,
       "source_id": "serpapi-news",
       "status": "ok",
-      "undated": 63
+      "undated": 64
     },
     {
       "capped": false,
       "date_window_is_search_filter_only": true,
       "examined": 10,
-      "excluded": 3,
-      "lead_count": 7,
-      "observed_at": "2026-12-28T08:06:41Z",
+      "excluded": 5,
+      "lead_count": 5,
+      "observed_at": "2026-12-28T20:49:43Z",
       "request": {
         "num": 10,
         "q": "(site:x.com OR site:twitter.com) (Ethereum OR Solidity) (hack OR exploit OR drained) after:2026-12-21 before:2026-12-29"
       },
       "request_url": "https://serpapi.com/search.json",
-      "response_sha256": "c6094dd4c5fd3594bed1b0aa9fc3fb99335bc1303cfa7de72a0c71cdcc574862",
+      "response_sha256": "33382cd3c5d86b910870e554e62e847b396509e571f60ea4dae7e564beb61b87",
       "scan_capped": false,
       "single_page": true,
       "source_id": "serpapi-x-links",

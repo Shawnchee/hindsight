@@ -137,7 +137,7 @@
     }
   ],
   "last_refresh": {
-    "added": 2,
+    "added": 0,
     "metadata_files_checked": 8,
     "pending": 26,
     "source": "DeFiHackLabs"
@@ -166,12 +166,12 @@
     {
       "date": "2026-12-18",
       "name": "SKC",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-17",
       "name": "MemeNation",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-17",
@@ -186,22 +186,22 @@
     {
       "date": "2026-12-16",
       "name": "PositionExchange",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-16",
       "name": "Meshswap",
-      "reason": "daily_fetch_cap"
+      "reason": "source_metadata_unavailable"
     },
     {
       "date": "2026-12-16",
       "name": "FCNY",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-15",
       "name": "YYDS",
-      "reason": "daily_fetch_cap"
+      "reason": "source_metadata_unavailable"
     },
     {
       "date": "2026-12-15",
@@ -275,8 +275,8 @@
     }
   ],
   "related_reports": {},
-  "scan_offset": 4,
+  "scan_offset": 8,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-27T07:14:32Z",
+  "updated_at": "2026-12-28T20:49:46Z",
   "upstream_commit": "a953999c0ed834b4acaea9a938e83c99de830a2c"
 }
