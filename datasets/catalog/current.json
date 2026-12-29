@@ -134,12 +134,39 @@
       "upstream_paths": [
         "src/test/2026-12/DAGrow_exp.sol"
       ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x329239599afb305da0a2ec69c58f8a6697f9f88d"
+      ],
+      "date": "2026-12-28",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_90698356b78a4c6fb3ab6e96",
+      "loss_reported": "~60,314 stablecoin units drained from the Swerve swUSD pool (attacker net ~37.75 ETH)",
+      "name": "Swerve",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/df1a64e3b69e147a7493b7300b38b7ca55824e89/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/df1a64e3b69e147a7493b7300b38b7ca55824e89/src/test/2026-12/Swerve_exp.sol",
+        "https://etherscan.io/tx/0xe5f97a904ff73b805630692cf409c3f0f1029840479f2f866761c067fe1d6fb5"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0xe5f97a904ff73b805630692cf409c3f0f1029840479f2f866761c067fe1d6fb5"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/Swerve_exp.sol"
+      ]
     }
   ],
   "last_refresh": {
-    "added": 0,
+    "added": 1,
     "metadata_files_checked": 8,
-    "pending": 26,
+    "pending": 25,
     "source": "DeFiHackLabs"
   },
   "pending": [
@@ -161,7 +188,7 @@
     {
       "date": "2026-12-19",
       "name": "NestedFinance",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-18",
@@ -186,37 +213,37 @@
     {
       "date": "2026-12-16",
       "name": "PositionExchange",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-16",
       "name": "Meshswap",
-      "reason": "source_metadata_unavailable"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-16",
       "name": "FCNY",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-15",
       "name": "YYDS",
-      "reason": "source_metadata_unavailable"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-15",
       "name": "SOLAURUM",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-15",
       "name": "Lo0p",
-      "reason": "daily_fetch_cap"
+      "reason": "missing_attack_transaction_or_victim"
     },
     {
       "date": "2026-12-14",
       "name": "RootNFTStaking",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-14",
@@ -267,16 +294,11 @@
       "date": "2026-12-03",
       "name": "BitCat",
       "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-12-02",
-      "name": "PeakDeFi",
-      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 8,
+  "scan_offset": 12,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-28T20:49:46Z",
-  "upstream_commit": "a953999c0ed834b4acaea9a938e83c99de830a2c"
+  "updated_at": "2026-12-29T08:20:29Z",
+  "upstream_commit": "df1a64e3b69e147a7493b7300b38b7ca55824e89"
 }

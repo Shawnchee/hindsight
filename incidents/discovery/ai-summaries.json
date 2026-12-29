@@ -1,10 +1,10 @@
 {
   "last_attempt": {
-    "input_tokens": 428,
+    "input_tokens": 276,
     "model": "gemini-3.5-flash-lite",
-    "observed_at": "2026-12-27T07:14:33Z",
-    "output_tokens": 231,
-    "records": 2,
+    "observed_at": "2026-12-29T08:20:30Z",
+    "output_tokens": 107,
+    "records": 1,
     "requests": 1,
     "status": "ok"
   },
@@ -147,6 +147,20 @@
       "status": "ai_proposed",
       "summary": "Security research metadata concerning an incident involving LYNFI where a public MasterChef migration function interacted with attacker-seeded pairs, resulting in reported losses.",
       "support_quote": "Public MasterChef migrate into attacker-seeded pairs",
+      "training_eligible": false
+    },
+    {
+      "evaluation_eligible": false,
+      "generated_at": "2026-12-29T08:20:30Z",
+      "human_verified": false,
+      "id": "dhl_90698356b78a4c6fb3ab6e96",
+      "input_sha256": "a5d2339ef2bd62653b7a09f70847ca405cd14afba68876a4fffd4cf4cb9884e1",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "StableSwap get_D invariant manipulation via a balance press.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/df1a64e3b69e147a7493b7300b38b7ca55824e89/README.md",
+      "status": "ai_proposed",
+      "summary": "Security research regarding the Swerve protocol incident involving the swUSD pool, where an invariant manipulation vulnerability was allegedly exploited.",
+      "support_quote": "StableSwap get_D invariant manipulation draining the abandoned swUSD pool via a one-wei balance press",
       "training_eligible": false
     },
     {

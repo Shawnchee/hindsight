@@ -1,10 +1,10 @@
 {
   "ai_status": {
-    "input_tokens": 428,
+    "input_tokens": 276,
     "model": "gemini-3.5-flash-lite",
-    "observed_at": "2026-12-27T07:14:33Z",
-    "output_tokens": 231,
-    "records": 2,
+    "observed_at": "2026-12-29T08:20:30Z",
+    "output_tokens": 107,
+    "records": 1,
     "requests": 1,
     "status": "ok"
   },
@@ -149,6 +149,20 @@
       "support_quote": "Public MasterChef migrate into attacker-seeded pairs",
       "training_eligible": false
     },
+    "dhl_90698356b78a4c6fb3ab6e96": {
+      "evaluation_eligible": false,
+      "generated_at": "2026-12-29T08:20:30Z",
+      "human_verified": false,
+      "id": "dhl_90698356b78a4c6fb3ab6e96",
+      "input_sha256": "a5d2339ef2bd62653b7a09f70847ca405cd14afba68876a4fffd4cf4cb9884e1",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "StableSwap get_D invariant manipulation via a balance press.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/df1a64e3b69e147a7493b7300b38b7ca55824e89/README.md",
+      "status": "ai_proposed",
+      "summary": "Security research regarding the Swerve protocol incident involving the swUSD pool, where an invariant manipulation vulnerability was allegedly exploited.",
+      "support_quote": "StableSwap get_D invariant manipulation draining the abandoned swUSD pool via a one-wei balance press",
+      "training_eligible": false
+    },
     "dhl_924f5d54541d03c3e24bf649": {
       "evaluation_eligible": false,
       "generated_at": "2026-10-26T14:42:37Z",
@@ -198,10 +212,37 @@
     "url": "https://github.com/SunWeb3Sec/DeFiHackLabs"
   },
   "baseline_as_of": "2026-10-21",
-  "entry_count": 362,
+  "entry_count": 363,
   "limitations": "Reported metadata, not verified vulnerabilities. AI summaries are proposals. Possible news matches do not increase counts.",
-  "pending_count": 26,
+  "pending_count": 25,
   "records": [
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x329239599afb305da0a2ec69c58f8a6697f9f88d"
+      ],
+      "date": "2026-12-28",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_90698356b78a4c6fb3ab6e96",
+      "loss_reported": "~60,314 stablecoin units drained from the Swerve swUSD pool (attacker net ~37.75 ETH)",
+      "name": "Swerve",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/df1a64e3b69e147a7493b7300b38b7ca55824e89/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/df1a64e3b69e147a7493b7300b38b7ca55824e89/src/test/2026-12/Swerve_exp.sol",
+        "https://etherscan.io/tx/0xe5f97a904ff73b805630692cf409c3f0f1029840479f2f866761c067fe1d6fb5"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0xe5f97a904ff73b805630692cf409c3f0f1029840479f2f866761c067fe1d6fb5"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/Swerve_exp.sol"
+      ]
+    },
     {
       "chain_id": 1,
       "contracts": [
@@ -8889,8 +8930,8 @@
     }
   ],
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-28T20:49:46Z",
-  "upstream_commit": "a953999c0ed834b4acaea9a938e83c99de830a2c",
+  "updated_at": "2026-12-29T08:20:29Z",
+  "upstream_commit": "df1a64e3b69e147a7493b7300b38b7ca55824e89",
   "year_counts": {
     "2017": 2,
     "2018": 3,
@@ -8900,6 +8941,6 @@
     "2023": 77,
     "2024": 82,
     "2025": 58,
-    "2026": 64
+    "2026": 65
   }
 }
