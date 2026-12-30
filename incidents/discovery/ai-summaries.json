@@ -1,9 +1,9 @@
 {
   "last_attempt": {
-    "input_tokens": 276,
+    "input_tokens": 259,
     "model": "gemini-3.5-flash-lite",
-    "observed_at": "2026-12-29T08:20:30Z",
-    "output_tokens": 107,
+    "observed_at": "2026-12-30T07:54:33Z",
+    "output_tokens": 144,
     "records": 1,
     "requests": 1,
     "status": "ok"
@@ -175,6 +175,20 @@
       "status": "ai_proposed",
       "summary": "UNCXSmartTokenVesting pooled token deposits globally and suffered from a double-debit vulnerability on share counts during cancellation, enabling attackers to distort denominators and drain backing funds across multiple tokens.",
       "support_quote": "release() debits that global count but leaves the position's deposited shares in place and cancel() then debits the same shares a second time",
+      "training_eligible": false
+    },
+    {
+      "evaluation_eligible": false,
+      "generated_at": "2026-12-30T07:54:33Z",
+      "human_verified": false,
+      "id": "dhl_a75e6659a2da5943dc772cea",
+      "input_sha256": "0b6c4653811ee794f2b5a64b83b08b1f768ad99d8de8244daec85fbf90cf6bc2",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Curve read-only reentrancy leading to incorrect price reading by the wstETH adapter.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/5907e3faa36f87a420872006123af5eb18ac13e5/README.md",
+      "status": "ai_proposed",
+      "summary": "Security research regarding SenseFinance indicates that a Curve read-only reentrancy condition stored a low stETH price, which was subsequently read by the wstETH adapter scale.",
+      "support_quote": "Curve read-only reentrancy stores a low stETH price that the wstETH adapter scale reads",
       "training_eligible": false
     },
     {

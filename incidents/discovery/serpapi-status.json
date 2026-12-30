@@ -1,41 +1,41 @@
 {
   "coverage": "bounded discovery only; no guarantee of complete or current incident coverage",
   "failed_sources": 0,
-  "lead_count": 259,
-  "observed_at": "2026-12-29T08:20:07Z",
+  "lead_count": 262,
+  "observed_at": "2026-12-30T07:54:24Z",
   "sources": [
     {
       "capped": false,
       "date_window_is_search_filter_only": true,
-      "examined": 63,
-      "excluded": 55,
+      "examined": 61,
+      "excluded": 53,
       "lead_count": 8,
-      "observed_at": "2026-12-29T08:20:07Z",
+      "observed_at": "2026-12-30T07:54:24Z",
       "request": {
         "num": 10,
-        "q": "(Ethereum OR Solidity) (hack OR exploit OR drained) after:2026-12-22 before:2026-12-30"
+        "q": "(Ethereum OR Solidity) (hack OR exploit OR drained) after:2026-12-23 before:2026-12-31"
       },
       "request_url": "https://serpapi.com/search.json",
-      "response_sha256": "5a92ee03de21d54ea161afc3d22fb282d056dea2a84fcd027e122fca29f4bcda",
+      "response_sha256": "91aec07666a3998ecb54ef6d886ca9eebd18c13d9602b85f368905bc425c0ec6",
       "scan_capped": false,
       "single_page": true,
       "source_id": "serpapi-news",
       "status": "ok",
-      "undated": 63
+      "undated": 61
     },
     {
       "capped": false,
       "date_window_is_search_filter_only": true,
       "examined": 10,
-      "excluded": 3,
-      "lead_count": 7,
-      "observed_at": "2026-12-29T08:20:07Z",
+      "excluded": 4,
+      "lead_count": 6,
+      "observed_at": "2026-12-30T07:54:24Z",
       "request": {
         "num": 10,
-        "q": "(site:x.com OR site:twitter.com) (Ethereum OR Solidity) (hack OR exploit OR drained) after:2026-12-22 before:2026-12-30"
+        "q": "(site:x.com OR site:twitter.com) (Ethereum OR Solidity) (hack OR exploit OR drained) after:2026-12-23 before:2026-12-31"
       },
       "request_url": "https://serpapi.com/search.json",
-      "response_sha256": "058ebf67fe976017269377e38220cd5e4cff4175575b9d006aefc373fe6f4f8a",
+      "response_sha256": "fd7c2f30bf193481ecc2af7b6196e7c109ffe3eef30a5d2158478f2775ed82ee",
       "scan_capped": false,
       "single_page": true,
       "source_id": "serpapi-x-links",

@@ -1,9 +1,9 @@
 {
   "ai_status": {
-    "input_tokens": 276,
+    "input_tokens": 259,
     "model": "gemini-3.5-flash-lite",
-    "observed_at": "2026-12-29T08:20:30Z",
-    "output_tokens": 107,
+    "observed_at": "2026-12-30T07:54:33Z",
+    "output_tokens": 144,
     "records": 1,
     "requests": 1,
     "status": "ok"
@@ -177,6 +177,20 @@
       "support_quote": "release() debits that global count but leaves the position's deposited shares in place and cancel() then debits the same shares a second time",
       "training_eligible": false
     },
+    "dhl_a75e6659a2da5943dc772cea": {
+      "evaluation_eligible": false,
+      "generated_at": "2026-12-30T07:54:33Z",
+      "human_verified": false,
+      "id": "dhl_a75e6659a2da5943dc772cea",
+      "input_sha256": "0b6c4653811ee794f2b5a64b83b08b1f768ad99d8de8244daec85fbf90cf6bc2",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Curve read-only reentrancy leading to incorrect price reading by the wstETH adapter.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/5907e3faa36f87a420872006123af5eb18ac13e5/README.md",
+      "status": "ai_proposed",
+      "summary": "Security research regarding SenseFinance indicates that a Curve read-only reentrancy condition stored a low stETH price, which was subsequently read by the wstETH adapter scale.",
+      "support_quote": "Curve read-only reentrancy stores a low stETH price that the wstETH adapter scale reads",
+      "training_eligible": false
+    },
     "dhl_b9ca6c0dac8eb0cc1d43401f": {
       "evaluation_eligible": false,
       "generated_at": "2026-12-25T07:40:18Z",
@@ -212,10 +226,38 @@
     "url": "https://github.com/SunWeb3Sec/DeFiHackLabs"
   },
   "baseline_as_of": "2026-10-21",
-  "entry_count": 363,
+  "entry_count": 364,
   "limitations": "Reported metadata, not verified vulnerabilities. AI summaries are proposals. Possible news matches do not increase counts.",
-  "pending_count": 25,
+  "pending_count": 24,
   "records": [
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x36c744dd2916e9e04173bee9d93d554f955a999d",
+        "0xab55bf4dfbf469ebfe082b7872557d1f87692fe6"
+      ],
+      "date": "2026-12-28",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_a75e6659a2da5943dc772cea",
+      "loss_reported": "0.6892 wstETH (about 1.3K USD)",
+      "name": "SenseFinance",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/5907e3faa36f87a420872006123af5eb18ac13e5/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/5907e3faa36f87a420872006123af5eb18ac13e5/src/test/2026-12/SenseFinance_exp.sol",
+        "https://etherscan.io/tx/0x42209bb2e5ca0622f9540623331e500aff7886ebe67b0c467cc784eca0c7edb6"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x42209bb2e5ca0622f9540623331e500aff7886ebe67b0c467cc784eca0c7edb6"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/SenseFinance_exp.sol"
+      ]
+    },
     {
       "chain_id": 1,
       "contracts": [
@@ -8930,8 +8972,8 @@
     }
   ],
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-29T08:20:29Z",
-  "upstream_commit": "df1a64e3b69e147a7493b7300b38b7ca55824e89",
+  "updated_at": "2026-12-30T07:54:31Z",
+  "upstream_commit": "5907e3faa36f87a420872006123af5eb18ac13e5",
   "year_counts": {
     "2017": 2,
     "2018": 3,
@@ -8941,6 +8983,6 @@
     "2023": 77,
     "2024": 82,
     "2025": 58,
-    "2026": 65
+    "2026": 66
   }
 }

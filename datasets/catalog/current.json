@@ -161,12 +161,40 @@
       "upstream_paths": [
         "src/test/2026-12/Swerve_exp.sol"
       ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x36c744dd2916e9e04173bee9d93d554f955a999d",
+        "0xab55bf4dfbf469ebfe082b7872557d1f87692fe6"
+      ],
+      "date": "2026-12-28",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_a75e6659a2da5943dc772cea",
+      "loss_reported": "0.6892 wstETH (about 1.3K USD)",
+      "name": "SenseFinance",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/5907e3faa36f87a420872006123af5eb18ac13e5/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/5907e3faa36f87a420872006123af5eb18ac13e5/src/test/2026-12/SenseFinance_exp.sol",
+        "https://etherscan.io/tx/0x42209bb2e5ca0622f9540623331e500aff7886ebe67b0c467cc784eca0c7edb6"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x42209bb2e5ca0622f9540623331e500aff7886ebe67b0c467cc784eca0c7edb6"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/SenseFinance_exp.sol"
+      ]
     }
   ],
   "last_refresh": {
     "added": 1,
     "metadata_files_checked": 8,
-    "pending": 25,
+    "pending": 24,
     "source": "DeFiHackLabs"
   },
   "pending": [
@@ -228,42 +256,42 @@
     {
       "date": "2026-12-15",
       "name": "YYDS",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-15",
       "name": "SOLAURUM",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-15",
       "name": "Lo0p",
-      "reason": "missing_attack_transaction_or_victim"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-14",
       "name": "RootNFTStaking",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-14",
       "name": "Jarvis",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-14",
       "name": "ATR",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-10",
       "name": "SpaceDog",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-10",
       "name": "PREDICT",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-07",
@@ -289,16 +317,11 @@
       "date": "2026-12-03",
       "name": "ORAC",
       "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-12-03",
-      "name": "BitCat",
-      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 12,
+  "scan_offset": 16,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-29T08:20:29Z",
-  "upstream_commit": "df1a64e3b69e147a7493b7300b38b7ca55824e89"
+  "updated_at": "2026-12-30T07:54:31Z",
+  "upstream_commit": "5907e3faa36f87a420872006123af5eb18ac13e5"
 }
