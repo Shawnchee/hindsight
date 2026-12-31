@@ -1,12 +1,11 @@
 {
   "last_attempt": {
-    "input_tokens": 259,
+    "error": "http_503",
     "model": "gemini-3.5-flash-lite",
-    "observed_at": "2026-12-30T07:54:33Z",
-    "output_tokens": 144,
-    "records": 1,
+    "observed_at": "2026-12-31T07:57:40Z",
+    "records": 0,
     "requests": 1,
-    "status": "ok"
+    "status": "failed"
   },
   "records": [
     {

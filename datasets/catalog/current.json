@@ -189,29 +189,76 @@
       "upstream_paths": [
         "src/test/2026-12/SenseFinance_exp.sol"
       ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xa088aef966cad7fe0b38e28c2e07590127ab4ccb"
+      ],
+      "date": "2026-12-30",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_60543945279136aa9952973e",
+      "loss_reported": "~19.4K USD (12,537.62 USDC and 109,781.73 SPOT over the first attack and its repeats by other senders; ~1.07K USD in the reproduced transaction)",
+      "name": "BillBroker",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/3846ead452ce46e44ef87aeb7f13496a367a0536/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/3846ead452ce46e44ef87aeb7f13496a367a0536/src/test/2026-12/BillBroker_exp.sol",
+        "https://etherscan.io/tx/0x13358cd683fb0cbd5ce211474f91106f55439095d7395c4bf92bb3fc9e168875"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x13358cd683fb0cbd5ce211474f91106f55439095d7395c4bf92bb3fc9e168875"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/BillBroker_exp.sol"
+      ]
     }
   ],
   "last_refresh": {
     "added": 1,
     "metadata_files_checked": 8,
-    "pending": 24,
+    "pending": 23,
     "source": "DeFiHackLabs"
   },
   "pending": [
     {
+      "date": "2026-12-29",
+      "name": "XUSDFarm",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "SpfToken",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "RUIFinance",
+      "reason": "chain_missing_or_conflicting"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "QubitLiquidation",
+      "reason": "daily_fetch_cap"
+    },
+    {
       "date": "2026-12-23",
       "name": "CHANGE",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-21",
       "name": "SynFutures",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-21",
       "name": "LIBERO",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-19",
@@ -292,36 +339,11 @@
       "date": "2026-12-10",
       "name": "PREDICT",
       "reason": "chain_missing_or_conflicting"
-    },
-    {
-      "date": "2026-12-07",
-      "name": "Xave",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-12-07",
-      "name": "BAKStaking",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-12-04",
-      "name": "MaverickBinPool02",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-12-04",
-      "name": "MaverickBinPool",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-12-03",
-      "name": "ORAC",
-      "reason": "daily_fetch_cap"
     }
   ],
   "related_reports": {},
-  "scan_offset": 16,
+  "scan_offset": 0,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-30T07:54:31Z",
-  "upstream_commit": "5907e3faa36f87a420872006123af5eb18ac13e5"
+  "updated_at": "2026-12-31T07:57:38Z",
+  "upstream_commit": "3846ead452ce46e44ef87aeb7f13496a367a0536"
 }
