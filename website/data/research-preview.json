@@ -1,8 +1,8 @@
 {
   "catalog": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "baseline_commit": "23c7bd83ccb4524972a9493617fcc8764ab6269b",
-    "entry_count": 365,
+    "entry_count": 371,
     "examples": [
       {
         "catalog_record_url": "data/catalog.json",
@@ -11,11 +11,11 @@
         "data_stage": "catalog_entry",
         "enriched_snapshot_member": false,
         "human_adjudication": "not_established",
-        "incident_id": "dhl_60543945279136aa9952973e",
-        "name": "BillBroker",
-        "reported_date": "2026-12-30",
+        "incident_id": "dhl_d967b28cf0be439ccaf47278",
+        "name": "ImfLiquidityManager",
+        "reported_date": "2026-12-31",
         "source_coverage": "not_assessed_by_this_preview",
-        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/3846ead452ce46e44ef87aeb7f13496a367a0536/README.md"
+        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md"
       },
       {
         "catalog_record_url": "data/catalog.json",
@@ -24,11 +24,11 @@
         "data_stage": "catalog_entry",
         "enriched_snapshot_member": false,
         "human_adjudication": "not_established",
-        "incident_id": "dhl_a75e6659a2da5943dc772cea",
-        "name": "SenseFinance",
-        "reported_date": "2026-12-28",
+        "incident_id": "dhl_bf44251d6bb9bf29f0b354e4",
+        "name": "Demax",
+        "reported_date": "2026-12-31",
         "source_coverage": "not_assessed_by_this_preview",
-        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/5907e3faa36f87a420872006123af5eb18ac13e5/README.md"
+        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md"
       },
       {
         "catalog_record_url": "data/catalog.json",
@@ -37,11 +37,11 @@
         "data_stage": "catalog_entry",
         "enriched_snapshot_member": false,
         "human_adjudication": "not_established",
-        "incident_id": "dhl_90698356b78a4c6fb3ab6e96",
-        "name": "Swerve",
-        "reported_date": "2026-12-28",
+        "incident_id": "dhl_50e91ac54b951fd01b62de1f",
+        "name": "TLALaunchPool",
+        "reported_date": "2026-12-31",
         "source_coverage": "not_assessed_by_this_preview",
-        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/df1a64e3b69e147a7493b7300b38b7ca55824e89/README.md"
+        "upstream_index_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md"
       },
       {
         "catalog_record_url": "https://github.com/Shawnchee/hindsight/blob/main/m0/catalog/ethereum_incidents.csv#L299",
@@ -85,7 +85,7 @@
     ],
     "selection": "Three most recent dated entries for each displayed year; no root-cause labels, PoCs or private source included.",
     "source_csv_sha256": "68f928dc48258302d6cd44a41efd962dddefa6bb1840e1cf3034d268a4b74dd1",
-    "upstream_commit": "3846ead452ce46e44ef87aeb7f13496a367a0536",
+    "upstream_commit": "734139eb6c55d4406f6b5ac91f3bfe17435d5ddd",
     "year_counts": {
       "2017": 2,
       "2018": 3,
@@ -95,7 +95,7 @@
       "2023": 77,
       "2024": 82,
       "2025": 58,
-      "2026": 67
+      "2026": 73
     }
   },
   "charts": {
@@ -137,7 +137,7 @@
         "year": "2025"
       },
       {
-        "entries": 67,
+        "entries": 73,
         "year": "2026"
       }
     ],

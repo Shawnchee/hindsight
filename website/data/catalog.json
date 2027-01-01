@@ -1,11 +1,12 @@
 {
   "ai_status": {
-    "error": "http_503",
+    "input_tokens": 1281,
     "model": "gemini-3.5-flash-lite",
-    "observed_at": "2026-12-31T07:57:40Z",
-    "records": 0,
+    "observed_at": "2027-01-01T08:19:08Z",
+    "output_tokens": 857,
+    "records": 7,
     "requests": 1,
-    "status": "failed"
+    "status": "ok"
   },
   "ai_summaries": {
     "20260916_Flamincome": {
@@ -120,6 +121,34 @@
       "support_quote": "the idle BiFi USDT market freezes its per-block exchange rate and stores the entire 264,059-block inactive gap on the first action",
       "training_eligible": false
     },
+    "dhl_0b756ffdee59acd46f734d25": {
+      "evaluation_eligible": false,
+      "generated_at": "2027-01-01T08:19:08Z",
+      "human_verified": false,
+      "id": "dhl_0b756ffdee59acd46f734d25",
+      "input_sha256": "4b115b56c14ba4e9ce52c57a0908ce212e3c121483a896fdf451136cc25ace6a",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Swaps priced from cash to liability ratio whose scale changes via deposits and withdrawals.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+      "status": "ai_proposed",
+      "summary": "Research analysis of the TectonicPool incident involving asset pricing mechanisms tied to cash-to-liability ratios.",
+      "support_quote": "swaps are priced from each asset's cash to liability ratio, whose scale a deposit and a withdrawal change in the same transaction",
+      "training_eligible": false
+    },
+    "dhl_2556de2ec34a76f51f956de2": {
+      "evaluation_eligible": false,
+      "generated_at": "2027-01-01T08:19:08Z",
+      "human_verified": false,
+      "id": "dhl_2556de2ec34a76f51f956de2",
+      "input_sha256": "3374419ba2ae48a473d0120ad2f824972f729db54754fc69f60b488d41af6cb4",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Vault shares priced at full vault sale value while withdrawals sell fractional slices differently.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+      "status": "ai_proposed",
+      "summary": "Research analysis of the DigitalReserve incident involving discrepancies between full valuation and partial withdrawals.",
+      "support_quote": "vault shares are priced at the value of selling the whole vault while a withdrawal sells only a slice at a better price",
+      "training_eligible": false
+    },
     "dhl_44dac20be2b1d99c1f6df914": {
       "evaluation_eligible": false,
       "generated_at": "2026-12-27T07:14:33Z",
@@ -146,6 +175,48 @@
       "status": "ai_proposed",
       "summary": "Security research metadata concerning an incident involving LYNFI where a public MasterChef migration function interacted with attacker-seeded pairs, resulting in reported losses.",
       "support_quote": "Public MasterChef migrate into attacker-seeded pairs",
+      "training_eligible": false
+    },
+    "dhl_4935b5ff8782ed75eb18271e": {
+      "evaluation_eligible": false,
+      "generated_at": "2027-01-01T08:19:08Z",
+      "human_verified": false,
+      "id": "dhl_4935b5ff8782ed75eb18271e",
+      "input_sha256": "83e595b015d89a26415d621b8eee412fc716eb11f6069e18f3dc10001b80d463",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "lpValue reads token balances of the Uniswap pair directly, allowing balance inflation to increase share price.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+      "status": "ai_proposed",
+      "summary": "Research analysis of the KfbetVault incident where share pricing relied on raw pool token balances.",
+      "support_quote": "lpValue reads the token balances of the Uniswap pair, so tokens sent to the pair inflate the share price",
+      "training_eligible": false
+    },
+    "dhl_50e91ac54b951fd01b62de1f": {
+      "evaluation_eligible": false,
+      "generated_at": "2027-01-01T08:19:08Z",
+      "human_verified": false,
+      "id": "dhl_50e91ac54b951fd01b62de1f",
+      "input_sha256": "88fba45d3040f69acb2cddb3fc232dcf6c6449047bc7fb32840fba28ecc966d3",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Deposit spends pool WETH on TLA with a minimum output of zero at an inflated price.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+      "status": "ai_proposed",
+      "summary": "Research analysis of the TLALaunchPool incident concerning token purchases with unconstrained minimum output.",
+      "support_quote": "deposit spends the pool's own WETH on TLA with a minimum output of 0 at a price the attacker raised",
+      "training_eligible": false
+    },
+    "dhl_60543945279136aa9952973e": {
+      "evaluation_eligible": false,
+      "generated_at": "2027-01-01T08:19:08Z",
+      "human_verified": false,
+      "id": "dhl_60543945279136aa9952973e",
+      "input_sha256": "7a18ee87a0f88329942828007aca57576f7e75a6af744b3c1a8d5a79863c64dd",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Swap fee averaged over asset ratio instead of sale amount, leading to overpayment on large trades.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+      "status": "ai_proposed",
+      "summary": "Research analysis of the BillBroker incident concerning flawed swap fee averaging calculations.",
+      "support_quote": "the swap fee is averaged over the asset ratio instead of the amount sold, so one large SPOT sale is overpaid",
       "training_eligible": false
     },
     "dhl_90698356b78a4c6fb3ab6e96": {
@@ -217,6 +288,34 @@
       "summary": "Research analysis of DadUSDC indicates that share price rounding down during burning operations allowed a large stake to redeem more value than initially contributed.",
       "support_quote": "Six digit share price rounded down when burning lets a huge stake redeem more than it paid",
       "training_eligible": false
+    },
+    "dhl_bf44251d6bb9bf29f0b354e4": {
+      "evaluation_eligible": false,
+      "generated_at": "2027-01-01T08:19:08Z",
+      "human_verified": false,
+      "id": "dhl_bf44251d6bb9bf29f0b354e4",
+      "input_sha256": "4c91ced02e7e38952e0cd462fed98e3062593f6bbc48cd925cbc8029c75240eb",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Router fixes swap outputs before re-entrant transferFrom execution on a pair lacking k-invariant checks.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+      "status": "ai_proposed",
+      "summary": "Research analysis of the Demax incident highlighting re-entrancy risks in router transfers and missing invariant checks.",
+      "support_quote": "router fixes swap outputs before pulling a token whose transferFrom re-enters, and the pair has no k check",
+      "training_eligible": false
+    },
+    "dhl_d967b28cf0be439ccaf47278": {
+      "evaluation_eligible": false,
+      "generated_at": "2027-01-01T08:19:08Z",
+      "human_verified": false,
+      "id": "dhl_d967b28cf0be439ccaf47278",
+      "input_sha256": "c56021598f19db27bfeee9686e57eb4b08c654f1cb78891f2773ea344d2aecbf",
+      "model": "gemini-3.5-flash-lite",
+      "root_cause": "Sync function re-mints vault assets as sell-side liquidity at manipulated ticks.",
+      "source_url": "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+      "status": "ai_proposed",
+      "summary": "Research analysis of the ImfLiquidityManager incident involving vault liquidity re-minting during tick manipulation.",
+      "support_quote": "sync re-mints the vault PEPE as sell-side liquidity at the pool's current tick, which the attacker had pushed down",
+      "training_eligible": false
     }
   },
   "attribution": {
@@ -225,10 +324,173 @@
     "url": "https://github.com/SunWeb3Sec/DeFiHackLabs"
   },
   "baseline_as_of": "2026-10-21",
-  "entry_count": 365,
+  "entry_count": 371,
   "limitations": "Reported metadata, not verified vulnerabilities. AI summaries are proposals. Possible news matches do not increase counts.",
-  "pending_count": 23,
+  "pending_count": 17,
   "records": [
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xbdfec477b9691fdc4e436431da5f315000fd4f24"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_d967b28cf0be439ccaf47278",
+      "loss_reported": "~199 USD over 3 transactions in one block (393.0M PEPE left the vault for 1,293 USDS, worth 1,492 at the price before)",
+      "name": "ImfLiquidityManager",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/ImfLiquidityManager_exp.sol",
+        "https://etherscan.io/tx/0xf069ebae41d6e20649483498adb1592789a9e552b2e959a1e4d3eedae6c047f0"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0xf069ebae41d6e20649483498adb1592789a9e552b2e959a1e4d3eedae6c047f0"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/ImfLiquidityManager_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x487a0c3fad4e7211bce3effbc5e6edcbb1979ddb",
+        "0xc0ee572c0a6a560ad40dd3bf8a86d7872b6c1025"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_bf44251d6bb9bf29f0b354e4",
+      "loss_reported": "~113 USD (0.035359 WETH and 54.96 USDT)",
+      "name": "Demax",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/Demax_exp.sol",
+        "https://etherscan.io/tx/0xeea6942870347f39259473daf3e1bc63742fb619f44e6fe1014ecbabbdf4afeb"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0xeea6942870347f39259473daf3e1bc63742fb619f44e6fe1014ecbabbdf4afeb"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/Demax_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x82bcfb5695a7e5c3ce2a9f49bfaf6e28bb23f486"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_50e91ac54b951fd01b62de1f",
+      "loss_reported": "~1.56K USD (the pool paid 0.9824 WETH for TLA that could be sold for 0.0288 WETH)",
+      "name": "TLALaunchPool",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/TLALaunchPool_exp.sol",
+        "https://etherscan.io/tx/0xe373f44c4d975e7aaec7b97e4281c9029276b61fdc37e09f3ca6a44f8952754d"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0xe373f44c4d975e7aaec7b97e4281c9029276b61fdc37e09f3ca6a44f8952754d"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/TLALaunchPool_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x18e9be45b0e917b5648eb6716ece2de87474e535"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_4935b5ff8782ed75eb18271e",
+      "loss_reported": "~125 USD",
+      "name": "KfbetVault",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/KfbetVault_exp.sol",
+        "https://etherscan.io/tx/0x5ad273e6ec44a145e2197fdf04cffa9695db0e9f9816be76beed688ccdb9e128"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x5ad273e6ec44a145e2197fdf04cffa9695db0e9f9816be76beed688ccdb9e128"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/KfbetVault_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x6fb60915a541919f497a7db044541919ec92dfbe"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_2556de2ec34a76f51f956de2",
+      "loss_reported": "~690 USD over 8 transactions (~175 USD in the reproduced transaction)",
+      "name": "DigitalReserve",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/DigitalReserve_exp.sol",
+        "https://etherscan.io/tx/0x60c19321e03fce625f40e839394fafba43e7000bff9e7dfc78fb8c27cf05e03d"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x60c19321e03fce625f40e839394fafba43e7000bff9e7dfc78fb8c27cf05e03d"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/DigitalReserve_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xa63702cc2bb045a00bb9b61de2de4b4023949297"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_0b756ffdee59acd46f734d25",
+      "loss_reported": "~49.6K USD (the whole pool, emptied within 41 minutes by several senders; ~4.9K USD in the reproduced transaction)",
+      "name": "TectonicPool",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/TectonicPool_exp.sol",
+        "https://etherscan.io/tx/0x5581b5a78a9ecfbc95d4572d1e34cd3cac4cc4a6de2e90248463b29d1849c63f"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x5581b5a78a9ecfbc95d4572d1e34cd3cac4cc4a6de2e90248463b29d1849c63f"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/TectonicPool_exp.sol"
+      ]
+    },
     {
       "chain_id": 1,
       "contracts": [
@@ -8998,8 +9260,8 @@
     }
   ],
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-31T07:57:38Z",
-  "upstream_commit": "3846ead452ce46e44ef87aeb7f13496a367a0536",
+  "updated_at": "2027-01-01T08:19:06Z",
+  "upstream_commit": "734139eb6c55d4406f6b5ac91f3bfe17435d5ddd",
   "year_counts": {
     "2017": 2,
     "2018": 3,
@@ -9009,6 +9271,6 @@
     "2023": 77,
     "2024": 82,
     "2025": 58,
-    "2026": 67
+    "2026": 73
   }
 }

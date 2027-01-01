@@ -216,12 +216,175 @@
       "upstream_paths": [
         "src/test/2026-12/BillBroker_exp.sol"
       ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xa63702cc2bb045a00bb9b61de2de4b4023949297"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_0b756ffdee59acd46f734d25",
+      "loss_reported": "~49.6K USD (the whole pool, emptied within 41 minutes by several senders; ~4.9K USD in the reproduced transaction)",
+      "name": "TectonicPool",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/TectonicPool_exp.sol",
+        "https://etherscan.io/tx/0x5581b5a78a9ecfbc95d4572d1e34cd3cac4cc4a6de2e90248463b29d1849c63f"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x5581b5a78a9ecfbc95d4572d1e34cd3cac4cc4a6de2e90248463b29d1849c63f"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/TectonicPool_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x82bcfb5695a7e5c3ce2a9f49bfaf6e28bb23f486"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_50e91ac54b951fd01b62de1f",
+      "loss_reported": "~1.56K USD (the pool paid 0.9824 WETH for TLA that could be sold for 0.0288 WETH)",
+      "name": "TLALaunchPool",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/TLALaunchPool_exp.sol",
+        "https://etherscan.io/tx/0xe373f44c4d975e7aaec7b97e4281c9029276b61fdc37e09f3ca6a44f8952754d"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0xe373f44c4d975e7aaec7b97e4281c9029276b61fdc37e09f3ca6a44f8952754d"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/TLALaunchPool_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x18e9be45b0e917b5648eb6716ece2de87474e535"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_4935b5ff8782ed75eb18271e",
+      "loss_reported": "~125 USD",
+      "name": "KfbetVault",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/KfbetVault_exp.sol",
+        "https://etherscan.io/tx/0x5ad273e6ec44a145e2197fdf04cffa9695db0e9f9816be76beed688ccdb9e128"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x5ad273e6ec44a145e2197fdf04cffa9695db0e9f9816be76beed688ccdb9e128"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/KfbetVault_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0xbdfec477b9691fdc4e436431da5f315000fd4f24"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_d967b28cf0be439ccaf47278",
+      "loss_reported": "~199 USD over 3 transactions in one block (393.0M PEPE left the vault for 1,293 USDS, worth 1,492 at the price before)",
+      "name": "ImfLiquidityManager",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/ImfLiquidityManager_exp.sol",
+        "https://etherscan.io/tx/0xf069ebae41d6e20649483498adb1592789a9e552b2e959a1e4d3eedae6c047f0"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0xf069ebae41d6e20649483498adb1592789a9e552b2e959a1e4d3eedae6c047f0"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/ImfLiquidityManager_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x6fb60915a541919f497a7db044541919ec92dfbe"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_2556de2ec34a76f51f956de2",
+      "loss_reported": "~690 USD over 8 transactions (~175 USD in the reproduced transaction)",
+      "name": "DigitalReserve",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/DigitalReserve_exp.sol",
+        "https://etherscan.io/tx/0x60c19321e03fce625f40e839394fafba43e7000bff9e7dfc78fb8c27cf05e03d"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0x60c19321e03fce625f40e839394fafba43e7000bff9e7dfc78fb8c27cf05e03d"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/DigitalReserve_exp.sol"
+      ]
+    },
+    {
+      "chain_id": 1,
+      "contracts": [
+        "0x487a0c3fad4e7211bce3effbc5e6edcbb1979ddb",
+        "0xc0ee572c0a6a560ad40dd3bf8a86d7872b6c1025"
+      ],
+      "date": "2026-12-31",
+      "evaluation_eligible": false,
+      "human_verified": false,
+      "id": "dhl_bf44251d6bb9bf29f0b354e4",
+      "loss_reported": "~113 USD (0.035359 WETH and 54.96 USDT)",
+      "name": "Demax",
+      "reported_cause": null,
+      "sources": [
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/README.md",
+        "https://github.com/SunWeb3Sec/DeFiHackLabs/blob/734139eb6c55d4406f6b5ac91f3bfe17435d5ddd/src/test/2026-12/Demax_exp.sol",
+        "https://etherscan.io/tx/0xeea6942870347f39259473daf3e1bc63742fb619f44e6fe1014ecbabbdf4afeb"
+      ],
+      "stage": "upstream_metadata",
+      "status": "reported_unverified",
+      "training_eligible": false,
+      "transactions": [
+        "0xeea6942870347f39259473daf3e1bc63742fb619f44e6fe1014ecbabbdf4afeb"
+      ],
+      "upstream_paths": [
+        "src/test/2026-12/Demax_exp.sol"
+      ]
     }
   ],
   "last_refresh": {
-    "added": 1,
+    "added": 6,
     "metadata_files_checked": 8,
-    "pending": 23,
+    "pending": 17,
     "source": "DeFiHackLabs"
   },
   "pending": [
@@ -238,7 +401,7 @@
     {
       "date": "2026-12-29",
       "name": "RUIFinance",
-      "reason": "chain_missing_or_conflicting"
+      "reason": "daily_fetch_cap"
     },
     {
       "date": "2026-12-29",
@@ -309,41 +472,11 @@
       "date": "2026-12-15",
       "name": "SOLAURUM",
       "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-12-15",
-      "name": "Lo0p",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-12-14",
-      "name": "RootNFTStaking",
-      "reason": "daily_fetch_cap"
-    },
-    {
-      "date": "2026-12-14",
-      "name": "Jarvis",
-      "reason": "chain_missing_or_conflicting"
-    },
-    {
-      "date": "2026-12-14",
-      "name": "ATR",
-      "reason": "chain_missing_or_conflicting"
-    },
-    {
-      "date": "2026-12-10",
-      "name": "SpaceDog",
-      "reason": "chain_missing_or_conflicting"
-    },
-    {
-      "date": "2026-12-10",
-      "name": "PREDICT",
-      "reason": "chain_missing_or_conflicting"
     }
   ],
   "related_reports": {},
-  "scan_offset": 0,
+  "scan_offset": 4,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2026-12-31T07:57:38Z",
-  "upstream_commit": "3846ead452ce46e44ef87aeb7f13496a367a0536"
+  "updated_at": "2027-01-01T08:19:06Z",
+  "upstream_commit": "734139eb6c55d4406f6b5ac91f3bfe17435d5ddd"
 }
