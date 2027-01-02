@@ -9260,7 +9260,7 @@
     }
   ],
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2027-01-01T08:19:06Z",
+  "updated_at": "2027-01-02T07:44:40Z",
   "upstream_commit": "734139eb6c55d4406f6b5ac91f3bfe17435d5ddd",
   "year_counts": {
     "2017": 2,

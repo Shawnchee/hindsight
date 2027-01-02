@@ -382,7 +382,7 @@
     }
   ],
   "last_refresh": {
-    "added": 6,
+    "added": 0,
     "metadata_files_checked": 8,
     "pending": 17,
     "source": "DeFiHackLabs"
@@ -401,12 +401,12 @@
     {
       "date": "2026-12-29",
       "name": "RUIFinance",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-29",
       "name": "QubitLiquidation",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-23",
@@ -431,22 +431,22 @@
     {
       "date": "2026-12-18",
       "name": "SKC",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-17",
       "name": "MemeNation",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-17",
       "name": "CosmicSignatureGame",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-16",
       "name": "TheCryptSpace",
-      "reason": "daily_fetch_cap"
+      "reason": "chain_missing_or_conflicting"
     },
     {
       "date": "2026-12-16",
@@ -475,8 +475,8 @@
     }
   ],
   "related_reports": {},
-  "scan_offset": 4,
+  "scan_offset": 8,
   "schema_version": "hindsight.catalog.v1",
-  "updated_at": "2027-01-01T08:19:06Z",
+  "updated_at": "2027-01-02T07:44:40Z",
   "upstream_commit": "734139eb6c55d4406f6b5ac91f3bfe17435d5ddd"
 }
